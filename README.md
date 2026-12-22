@@ -1,7 +1,5 @@
 <a href="https://tuonghuynh.tuongnakitomo.workers.dev/intro.mp4"><img src="assets/film.webp" width="100%" alt="Preview of a short film about Tuong Huynh: Hi, I'm Jack, hackathon results, a recycling kiosk, a keyboard of tools and 20 projects from 2026."></a>
 
-<p align="center"><a href="https://tuonghuynh.tuongnakitomo.workers.dev/intro.mp4"><b>Play the film with sound</b></a> (1:10)</p>
-
 # Hi, I'm Tuong. Call me Jack.
 
 I'm a second-year computer science student in Ho Chi Minh City who builds AI and backend systems. In 2026 I joined my first hackathon, then 13 more competitions. I want to make technology that reaches the people it usually leaves out.
